@@ -1,5 +1,5 @@
 [tools]
-jactionlint = { version = "2.6.0", workflow = "release.yaml" }
+arbitre = { version = "3.0.0", workflow = "release.yaml" }
 hk = { version = "2.13.0", workflow = "release.yml" }
 oxfmt = "0.75.0"
 rust = "1.100.0"
